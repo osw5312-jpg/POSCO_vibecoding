@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Newsroom | POSCO</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d7dadb",
+                    "on-surface-variant": "#43474f",
+                    "background": "#f7fafb",
+                    "outline-variant": "#c3c6d1",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#181c1d",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#a7c8ff",
+                    "tertiary-fixed": "#67ff8d",
+                    "industrial-charcoal": "#333333",
+                    "on-tertiary-fixed": "#002109",
+                    "surface-bright": "#f7fafb",
+                    "surface": "#f7fafb",
+                    "primary": "#001e40",
+                    "on-primary-fixed-variant": "#1f477b",
+                    "surface-container-highest": "#e0e3e4",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "secondary": "#5f5e5e",
+                    "posco-blue": "#003366",
+                    "on-primary-container": "#799dd6",
+                    "tertiary-fixed-dim": "#3ee271",
+                    "secondary-fixed": "#e4e2e1",
+                    "error-container": "#ffdad6",
+                    "outline": "#737780",
+                    "on-tertiary-container": "#00b350",
+                    "secondary-container": "#e4e2e1",
+                    "on-background": "#181c1d",
+                    "primary-fixed": "#d5e3ff",
+                    "on-primary-fixed": "#001b3c",
+                    "inverse-surface": "#2d3132",
+                    "surface-variant": "#e0e3e4",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#005321",
+                    "ink-black": "#080808",
+                    "inverse-on-surface": "#eef1f2",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#003c16",
+                    "on-tertiary": "#ffffff",
+                    "primary-container": "#003366",
+                    "on-secondary-fixed-variant": "#474747",
+                    "on-error": "#ffffff",
+                    "eco-green": "#03C75A",
+                    "surface-tint": "#3a5f94",
+                    "surface-container-high": "#e5e9ea",
+                    "surface-gray": "#F4F7F8",
+                    "on-secondary-container": "#656464",
+                    "tertiary": "#00240a",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#a7c8ff",
+                    "surface-container-low": "#f1f4f5",
+                    "secondary-fixed-dim": "#c8c6c6",
+                    "surface-container": "#ebeeef"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "margin-mobile": "20px",
+                    "margin-tablet": "32px",
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["IBM Plex Sans"],
+                    "body-md": ["IBM Plex Sans"],
+                    "headline-md": ["IBM Plex Sans"],
+                    "display-lg": ["IBM Plex Sans"],
+                    "headline-lg": ["IBM Plex Sans"],
+                    "body-lg": ["IBM Plex Sans"],
+                    "label-bold": ["IBM Plex Sans"],
+                    "label-sm": ["IBM Plex Sans"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .backdrop-blur-modern {
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        body {
+            font-family: 'IBM Plex Sans', sans-serif;
+            background-color: #f7fafb;
+        }
+        .news-card-gradient {
+            background: linear-gradient(to bottom, rgba(0, 51, 102, 0) 0%, rgba(0, 51, 102, 0.8) 100%);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #003366;
+        }
+    </style>
+</head>
+<body class="text-on-background">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest dark:bg-ink-black border-b border-outline-variant dark:border-industrial-charcoal">
+<div class="max-w-container-max mx-auto px-margin-desktop h-20 flex justify-between items-center">
+<div class="font-headline-md text-headline-md font-bold text-posco-blue dark:text-on-primary">
+                POSCO
+            </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-bold text-label-bold text-secondary dark:text-secondary-fixed-dim hover:text-posco-blue transition-colors duration-200" href="#">About</a>
+<a class="font-label-bold text-label-bold text-secondary dark:text-secondary-fixed-dim hover:text-posco-blue transition-colors duration-200" href="#">Business</a>
+<a class="font-label-bold text-label-bold text-secondary dark:text-secondary-fixed-dim hover:text-posco-blue transition-colors duration-200" href="#">Sustainability</a>
+<a class="font-label-bold text-label-bold text-posco-blue dark:text-primary-fixed-dim border-b-2 border-posco-blue pb-1" href="#">Newsroom</a>
+</nav>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2 font-label-bold text-label-bold text-secondary">
+<button class="hover:text-posco-blue transition-colors">EN</button>
+<span class="text-outline-variant">|</span>
+<button class="hover:text-posco-blue transition-colors">KR</button>
+</div>
+<div class="flex items-center gap-4 text-posco-blue">
+<span class="material-symbols-outlined cursor-pointer hover:opacity-70 transition-opacity" data-icon="language">language</span>
+<span class="material-symbols-outlined cursor-pointer hover:opacity-70 transition-opacity" data-icon="search">search</span>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative bg-posco-blue py-20 px-margin-desktop overflow-hidden">
+
+<div class="max-w-container-max mx-auto relative z-10">
+<span class="font-label-bold text-label-bold text-on-primary-container tracking-widest uppercase block mb-4">Latest Updates</span>
+<h1 class="font-display-lg text-display-lg text-on-primary mb-8 max-w-3xl">Forging a Sustainable Future through Materials and Innovation.</h1>
+<div class="flex flex-col md:flex-row items-center gap-4 w-full max-w-2xl">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-secondary" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-white border-none rounded-lg focus:ring-2 focus:ring-posco-blue font-body-md text-body-md" placeholder="Search press releases, stories, and media..." type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Filters -->
+<section class="bg-surface-container-low border-b border-outline-variant py-6 px-margin-desktop sticky top-20 z-40 backdrop-blur-modern">
+<div class="max-w-container-max mx-auto flex items-center justify-between gap-4 overflow-x-auto no-scrollbar">
+<div class="flex items-center gap-8">
+<button class="font-label-bold text-label-bold text-posco-blue border-b-2 border-posco-blue whitespace-nowrap px-1">All News</button>
+<button class="font-label-bold text-label-bold text-secondary hover:text-posco-blue transition-colors whitespace-nowrap px-1">Press Release</button>
+<button class="font-label-bold text-label-bold text-secondary hover:text-posco-blue transition-colors whitespace-nowrap px-1">Innovation</button>
+<button class="font-label-bold text-label-bold text-secondary hover:text-posco-blue transition-colors whitespace-nowrap px-1">Sustainability</button>
+<button class="font-label-bold text-label-bold text-secondary hover:text-posco-blue transition-colors whitespace-nowrap px-1">Global Network</button>
+<button class="font-label-bold text-label-bold text-secondary hover:text-posco-blue transition-colors whitespace-nowrap px-1">Media Kits</button>
+</div>
+<div class="hidden lg:flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+<span class="font-label-bold text-label-bold">Sort by: Newest</span>
+</div>
+</div>
+</section>
+<!-- Featured News Bento Grid -->
+<section class="py-16 px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Main Feature -->
+<div class="md:col-span-8 group relative overflow-hidden h-[600px] rounded-lg shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A professional high-angle photo of a modern green steel manufacturing facility with solar panels and wind turbines in the background. The scene is bright and clean with a sophisticated corporate aesthetic, using a palette of POSCO blue and vibrant eco green. High-tech machinery is visible in a spacious, airy environment under soft daylight." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCEeIqwBcMyiBpz_iv_yMoG5VkcL3ZGSfi0-UBuiQNWcf6JPoQTyz_zY2yJKpITNiVKtcySyaiId_EEFeBiQ3GuI_gc_syoaItBaUIqWcH-v8ZNVokxpuGveZlcTUQ-oXvk-UlBqrdw2AJrMTgw1uGlV2NKx1VJnfnxvTWiEWtC_ctTUpKOL_A_Tg2D8nrNfeKkn8N9n6hruJlOIMulBV6WuaGP6bmCCInXIamsFjYws06T2sSb4JVQ')"></div>
+<div class="absolute inset-0 news-card-gradient"></div>
+<div class="absolute bottom-0 left-0 p-10 w-full">
+<span class="inline-block px-3 py-1 bg-eco-green text-white font-label-bold text-[10px] uppercase rounded mb-4">Sustainability</span>
+<h2 class="font-headline-lg text-headline-lg text-white mb-4">POSCO Declares Roadmap for 2050 Carbon Neutrality via Hydrogen-Based Steelmaking</h2>
+<p class="font-body-md text-body-md text-white/80 mb-6 max-w-xl">Accelerating the transition to eco-friendly production methods to lead the global green materials industry.</p>
+<a class="inline-flex items-center gap-2 text-white font-label-bold group/btn" href="#">
+                                Read Full Story 
+                                <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Side Features -->
+<div class="md:col-span-4 flex flex-col gap-gutter">
+<div class="flex-1 group relative overflow-hidden rounded-lg shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A futuristic close-up of high-performance steel components used in electric vehicle batteries. The lighting is cold and clinical, highlighting technical precision and metallic textures with subtle blue glints. Minimalist digital overlays suggest scientific analysis and innovation." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDs7E50j79z2CCEJ_-8H2J8K-vumjgWklH7T3Dv_9R0ijgA3iBt2nmNIa6Pz5PBRfmvy5FCeypuYvt39fddXcKbtv7BFqHMgwui8AWlejP0bikBRhxSWHBZrqhP9af0z1kQBMsxqb-mrRYetD0dsai_J5-PQmflaTlb_GjOPDiWZgVebs4tL7alzn21WV8ncpPkRQ8X6v6hTVcoCXtFeQDDyZl449d-ZXoyYbeuTFhNsYirmA7c4Ktn')"></div>
+<div class="absolute inset-0 news-card-gradient"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<span class="inline-block px-2 py-1 bg-posco-blue text-white font-label-bold text-[10px] uppercase rounded mb-2">Innovation</span>
+<h3 class="font-headline-md text-headline-md text-white leading-tight">Next-Gen Materials for EV Batteries</h3>
+</div>
+</div>
+<div class="flex-1 group relative overflow-hidden rounded-lg shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A wide panoramic shot of a modern city skyline at sunset, with a prominent architectural landmark made of gleaming steel. The atmosphere is warm and hopeful, symbolizing global infrastructure and community. The lighting is soft and golden, reflecting off smooth metallic surfaces." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDrGhuMZzaPlEC6t4iaw1c2bk0lhEdpkXWvAaoDnMpJX7Ba8FHVtpD4iaMrXVrFdsL86a7lv8Lk1z5NKabqlC4Hi9joff1GB9M96S_Ws6348k5RrOC5DEuWgOyaLExFvSMXy0yxz7RrNN1YMZo0Wz8hTKucxY0599QU5D1uMGzOb6O6AXhA5hCs8N4OTnZVO2y0HzM3E65lY9AcBQbJJT-TT3O57XfJoHBSAawyDiR6zp7OpF6_UEO-')"></div>
+<div class="absolute inset-0 news-card-gradient"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<span class="inline-block px-2 py-1 bg-posco-blue text-white font-label-bold text-[10px] uppercase rounded mb-2">Global</span>
+<h3 class="font-headline-md text-headline-md text-white leading-tight">Strengthening Global Partnerships</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Masonry-like Grid for Secondary News -->
+<section class="pb-24 px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="flex items-center justify-between mb-10">
+<h2 class="font-headline-lg text-headline-lg text-posco-blue">Recent Press Releases</h2>
+<button class="font-label-bold text-label-bold text-secondary flex items-center gap-1 hover:text-posco-blue">
+                        View All <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- News Item 1 -->
+<div class="bg-white border border-outline-variant hover:border-posco-blue transition-all duration-300 group cursor-pointer p-1">
+<div class="h-56 overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A minimalist architectural detail of a steel structure with clean lines and geometric shadows. High-key lighting, corporate and professional feel, emphasizing structural integrity and modern engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_TrJ7zOLK2sIarFxFvIJZTio13nvLOLIT-hvUkAbKKGpCB4y8I6YjOKV9sznHqVDPzyYRiIgPNcylklKIR69RYsL5sbOsIAyiav7iSnUBdTAVTdYGNaB-LLzaMyJpMvMDMP7GsW7MB5W_FjiLDQR3f-g6R_Em9KR8HXrAnApvw2NfRITWbR0QeVbwxzGeXcsHN11PzA_shWuQ4pNNaQCsTvXDxEvmbq3bYs8-ZZAOP4QBccTKQmFp"/>
+</div>
+<div class="px-5 pb-6">
+<div class="flex items-center gap-4 mb-3">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Nov 24, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-posco-blue uppercase">News</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-posco-blue transition-colors">POSCO Wins 'Steel Sustainability' Award for Three Consecutive Years</h4>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">The World Steel Association recognizes POSCO's efforts in decarbonization and environmental stewardship.</p>
+</div>
+</div>
+<!-- News Item 2 -->
+<div class="bg-white border border-outline-variant hover:border-posco-blue transition-all duration-300 group cursor-pointer p-1">
+<div class="h-56 overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A laboratory setting with a researcher in a white coat working with advanced scientific equipment. Soft, cool lighting focused on a glowing technical display. The environment is sterile, modern, and high-tech, emphasizing R&amp;D and future-focused innovation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwEu2RrWL76-1mgPDeM5-Lpn19N0pWtr9GnoHgD5PlCYtjxedKynB_dWdHp9Jv4FGNkgjat4qdLUnpyLyUaerp62YSkBjXB1tt7mOl31fxS_1KbIl68TBa-QVVL4oUNv5Y7l8ziymLidvVsFbRS-t8og-U2hLOcSm4LuNyxPR6q74tDFq2IneoHiGQEndXjf_uNHY_usdSHpeqOTUjScb09-2OD248ExQlvuz1AXyOc4gKN7D684t-"/>
+</div>
+<div class="px-5 pb-6">
+<div class="flex items-center gap-4 mb-3">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Nov 22, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-posco-blue uppercase">Innovation</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-posco-blue transition-colors">Digital Twin Technology Implemented in Gwangyang Works</h4>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Real-time simulation and AI-driven predictive maintenance enhance operational efficiency by 15%.</p>
+</div>
+</div>
+<!-- News Item 3 -->
+<div class="bg-white border border-outline-variant hover:border-posco-blue transition-all duration-300 group cursor-pointer p-1">
+<div class="h-56 overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Two professionals in formal corporate attire shaking hands in a high-rise office with a floor-to-ceiling window overlooking a bustling harbor. The lighting is bright and airy. The scene represents trustworthy global business partnerships and economic growth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJCMAanmaEZpmWWrm0pqt9yrWRZeH8SugyK9QAgdq2dR6ZnYueCGiUnSbn0FVaYwUPE_sTBwA4_mSCI0ManM-qgpOct0kjaN7qfwcVgTz1L95zgS_i9vTHJdz_j7l8uzsFf6csDgTyXpmg7lrp-xv4EOZQ9zITxE92So2QSmNC3WhAmHkmnHdpNNVsrQgLXxWc0FEporIn7ljhONcjy0EDm4XTWoeqKpSev32E_wFUl5v0PI5XfEy1"/>
+</div>
+<div class="px-5 pb-6">
+<div class="flex items-center gap-4 mb-3">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Nov 18, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-posco-blue uppercase">Global</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-posco-blue transition-colors">Strategic MoU Signed with Global Energy Leaders for Green Hydrogen</h4>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Collaborative efforts to secure a stable supply chain for clean energy resources across Australia and Asia.</p>
+</div>
+</div>
+<!-- News Item 4 -->
+<div class="bg-white border border-outline-variant hover:border-posco-blue transition-all duration-300 group cursor-pointer p-1">
+<div class="h-56 overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A lush green forest area with a modern, low-impact structure subtly integrated into the nature. The lighting is natural and dappled. This represents corporate social responsibility and environmental harmony, with a serene and trustworthy atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyc1sUOHpPw4JPF0_DaPpkmSjYk7Q51w1sjz0eZ7gob-qZ-JGgvW1WXj-btCokKX9rNmo07PotkPqW8t-goHQ73V2J9NpAZGXCdKxQLvKCRYtkT24ZZe4xw9VuJZ8syXUVFYfxhlLbBmzOp4gJBgWQuYFYDg2aCfbkvUpwVHIBf48TODOhwBDwFa-nH8-1tcHgcYsiASlznGMQC2JkRbyqZqZlEEhnofWCqtR9E6Rg54F6li1HvUls"/>
+</div>
+<div class="px-5 pb-6">
+<div class="flex items-center gap-4 mb-3">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Nov 15, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-posco-blue uppercase">CSR</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-posco-blue transition-colors">Community 'Green Campus' Initiative Expands to 10 More Cities</h4>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Empowering local youth through ecological education and sustainable infrastructure development projects.</p>
+</div>
+</div>
+<!-- News Item 5 -->
+<div class="bg-white border border-outline-variant hover:border-posco-blue transition-all duration-300 group cursor-pointer p-1">
+<div class="h-56 overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A detail of liquid molten metal being poured with sparks flying in a controlled industrial environment. The lighting is dramatic, high-contrast, and focused on the orange glow of the heat against dark industrial shadows. Precision and strength are the primary themes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1D6Qynb-dgMie0iJKSLpkaInjdHrnUPANJ0p4fa_s_1Krpbauj5XAu7gla3pTonyUS0Pt20_zk3Wf_9MpfTKNJjdIv7iupRZpnCh8GUtqP1XZb93rd4i7jSZk289ZKo4vDDWcixiOurkLeW-DO85o54898Gu0OhkhOREXgWu9VZCZRrQbKVbdR7txSYzhOd52j0qLpmCTHpLHkrMbQcKgLhWElkuDQvliuwkS3KL-Gtv6MYmjjuXm"/>
+</div>
+<div class="px-5 pb-6">
+<div class="flex items-center gap-4 mb-3">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Nov 10, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-posco-blue uppercase">Operations</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-posco-blue transition-colors">Quarterly Earnings Report: Resilient Growth Amidst Market Volatility</h4>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">POSCO reports solid financial performance driven by high-value-added product sales and cost optimization.</p>
+</div>
+</div>
+<!-- News Item 6 -->
+<div class="bg-white border border-outline-variant hover:border-posco-blue transition-all duration-300 group cursor-pointer p-1">
+<div class="h-56 overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A clean, abstract image of futuristic circuit boards and data streams, representing high-tech digital transformation. The lighting is neon blue and white, very sleek and modern, conveying speed, intelligence, and digital advancement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYx-ywHSHNJfo_wb-XcAc7pv0viugWWe2WXVaslFrWof0IB64eRf3kDsSYFOBzA3URdNmw8P8ZNUL9s4JE-tb8VeCaMx97C4OxD2eprIsky0C93GVReIntefx9ICbczt-NnmeBEaJmvqSKJXMkZANwajFZTVTKcijyjeUIQAjUFS39EnnqJi67Tz5yptc5Rzg6LvdQzMHfgekHB8sj9Dzsy9ciIOYupYSpzYd31aQnbIXuqBrj7-RD"/>
+</div>
+<div class="px-5 pb-6">
+<div class="flex items-center gap-4 mb-3">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Nov 05, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="font-label-sm text-label-sm text-posco-blue uppercase">Tech</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-posco-blue transition-colors">POSCO AI Lab Unveils Next-Gen Materials Discovery Platform</h4>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Using generative AI to accelerate the research and development cycle of specialized alloy materials for aerospace.</p>
+</div>
+</div>
+</div>
+<div class="mt-16 flex justify-center">
+<button class="px-10 py-4 border border-industrial-charcoal text-industrial-charcoal font-label-bold text-label-bold rounded hover:bg-industrial-charcoal hover:text-white transition-all">
+                        Load More Articles
+                    </button>
+</div>
+</div>
+</section>
+<!-- Media Library Call to Action -->
+<section class="py-20 px-margin-desktop bg-industrial-charcoal text-white overflow-hidden relative">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row items-center justify-between gap-12 relative z-10">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg mb-6">Media Library &amp; Assets</h2>
+<p class="font-body-lg text-body-lg text-white/80 mb-8">Access high-resolution photos, b-roll footage, and official brand assets for press and editorial use.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-posco-blue text-white px-8 py-3 font-label-bold text-label-bold rounded hover:opacity-90 transition-opacity flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="cloud_download">cloud_download</span>
+                            Download Media Kit
+                        </button>
+<button class="border border-white/30 px-8 py-3 font-label-bold text-label-bold rounded hover:bg-white/10 transition-colors">
+                            Explore Archive
+                        </button>
+</div>
+</div>
+<div class="relative w-full md:w-1/3 aspect-square">
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-square bg-white/10 rounded-lg backdrop-blur-sm p-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl opacity-50" data-icon="image">image</span>
+</div>
+<div class="aspect-square bg-white/10 rounded-lg backdrop-blur-sm p-4 flex items-center justify-center translate-y-8">
+<span class="material-symbols-outlined text-4xl opacity-50" data-icon="videocam">videocam</span>
+</div>
+<div class="aspect-square bg-white/10 rounded-lg backdrop-blur-sm p-4 flex items-center justify-center -translate-y-4">
+<span class="material-symbols-outlined text-4xl opacity-50" data-icon="description">description</span>
+</div>
+<div class="aspect-square bg-white/10 rounded-lg backdrop-blur-sm p-4 flex items-center justify-center translate-y-4">
+<span class="material-symbols-outlined text-4xl opacity-50" data-icon="folder_zip">folder_zip</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Background Decoration -->
+<div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-posco-blue/20 to-transparent"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-margin-desktop flex flex-col md:flex-row justify-between items-start gap-gutter bg-industrial-charcoal dark:bg-ink-black border-t border-white/5">
+<div class="flex flex-col gap-6">
+<div class="font-headline-md text-headline-md font-bold text-white">POSCO</div>
+<p class="font-body-md text-body-md text-secondary-fixed-dim opacity-80 max-w-xs">
+                Building a better world through steel and innovative materials.
+            </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="flex flex-col gap-4">
+<h5 class="text-white font-label-bold">Company</h5>
+<nav class="flex flex-col gap-2">
+<a class="text-secondary-fixed-dim opacity-80 hover:opacity-100 hover:text-white transition-all font-body-md text-body-md" href="#">History</a>
+<a class="text-secondary-fixed-dim opacity-80 hover:opacity-100 hover:text-white transition-all font-body-md text-body-md" href="#">Vision</a>
+<a class="text-secondary-fixed-dim opacity-80 hover:opacity-100 hover:text-white transition-all font-body-md text-body-md" href="#">Management</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-white font-label-bold">Resources</h5>
+<nav class="flex flex-col gap-2">
+<a class="text-secondary-fixed-dim opacity-80 hover:opacity-100 hover:text-white transition-all font-body-md text-body-md" href="#">IR Center</a>
+<a class="text-on-primary underline font-body-md text-body-md" href="#">Newsroom</a>
+<a class="text-secondary-fixed-dim opacity-80 hover:opacity-100 hover:text-white transition-all font-body-md text-body-md" href="#">Sustainability Report</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4 col-span-2 md:col-span-1">
+<h5 class="text-white font-label-bold">Legal</h5>
+<nav class="flex flex-col gap-2">
+<a class="text-secondary-fixed-dim opacity-80 hover:opacity-100 hover:text-white transition-all font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-secondary-fixed-dim opacity-80 hover:opacity-100 hover:text-white transition-all font-body-md text-body-md" href="#">Legal Notice</a>
+<a class="text-secondary-fixed-dim opacity-80 hover:opacity-100 hover:text-white transition-all font-body-md text-body-md" href="#">Ethical Management</a>
+</nav>
+</div>
+</div>
+<div class="flex flex-col gap-6 items-end">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-white/50 hover:text-white cursor-pointer" data-icon="share">share</span>
+<span class="material-symbols-outlined text-white/50 hover:text-white cursor-pointer" data-icon="alternate_email">alternate_email</span>
+</div>
+<p class="font-body-md text-body-md text-secondary-fixed-dim opacity-80">
+                © 2024 POSCO. All rights reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Simple Micro-interactions
+        document.querySelectorAll('button, a').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                el.style.transform = 'scale(0.98)';
+            });
+            el.addEventListener('mouseup', () => {
+                el.style.transform = 'scale(1)';
+            });
+            el.addEventListener('mouseleave', () => {
+                el.style.transform = 'scale(1)';
+            });
+        });
+
+        // Search highlight effect
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('ring-2', 'ring-posco-blue');
+        });
+        searchInput.addEventListener('blur', () => {
+            searchInput.parentElement.classList.remove('ring-2', 'ring-posco-blue');
+        });
+    </script>
+<script src="../site.js"></script>
+</body></html>
